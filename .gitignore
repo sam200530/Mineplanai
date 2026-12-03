@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+npm-debug.log*
+
+# Project Specific / Outputs
+data/web_derived/
+.tmp/
+.gemini/
+brain/
+results_aime.txt
+results_*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+myenv/
+
+# Local generated artifacts and environment overrides
+/tmp/
+/output/
+.env.*
+!.env.example
+!.env.local.example
+
+# Only the OpenMines configuration is needed by MinePlan AI.
+# Exclude the upstream archive and unused source (including embedded credentials).
+/external_data/openmines_main.zip
+/external_data/openmines-main/*
+!/external_data/openmines-main/LICENSE
+!/external_data/openmines-main/README.md
+!/external_data/openmines-main/openmines/
+/external_data/openmines-main/openmines/*
+!/external_data/openmines-main/openmines/LICENSE
+!/external_data/openmines-main/openmines/src/
+/external_data/openmines-main/openmines/src/*
+!/external_data/openmines-main/openmines/src/conf/
+/external_data/openmines-main/openmines/src/conf/*
+!/external_data/openmines-main/openmines/src/conf/north_pit_mine.json
